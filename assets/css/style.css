@@ -1,0 +1,41 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-size: 1.6rem;
+  font-family: "Source Sans 3", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "PT Sans", sans-serif;
+}
+
+.header-wrapper {
+  width: 100%;
+  display: flex;
+  min-height: 496px;
+  background: url(../images/bg-banner-2.webp) no-repeat center / cover;
+}
+
+.inner {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.container {
+  width: 1170px;
+  min-height: 100px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: orange;
+}
