@@ -1,3 +1,9 @@
+:root {
+  --heading-font: "PT Sans", sans-serif;
+  --black-color: #000;
+  --white-color: #fff;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -17,7 +23,16 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: "PT Sans", sans-serif;
+  font-family: var(--heading-font);
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  background: transparent;
+  border: none;
 }
 
 .header-wrapper {
@@ -28,14 +43,59 @@ h6 {
 }
 
 .inner {
+  display: flex;
   width: 100%;
   background: rgba(0, 0, 0, 0.6);
 }
 
 .container {
   width: 1170px;
-  min-height: 100px;
+  padding-top: 40px;
   margin-left: auto;
   margin-right: auto;
-  background-color: orange;
+}
+
+.header-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav {
+  display: flex;
+}
+
+.nav a {
+  padding: 20px;
+  color: var(--white-color);
+  text-transform: uppercase;
+  text-decoration: none;
+  font-family: var(--heading-font);
+  font-weight: 600;
+  font-size: 1.5rem;
+  letter-spacing: 1.1px;
+}
+
+.action-wrapper {
+  display: flex;
+  gap: 20px;
+}
+
+.action-btn {
+  font-size: 2rem;
+  color: var(--white-color);
+  cursor: pointer;
+}
+
+.header-content {
+  display: flex;
+  flex-grow: 1;
+  justify-content: center;
+  align-items: center;
+  color: var(--white-color);
 }
